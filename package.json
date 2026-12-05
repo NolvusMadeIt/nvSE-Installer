@@ -1,0 +1,17 @@
+{
+  "name": "nvse-marketplace",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NolvusMadeIt/nvSE-Installer.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/NolvusMadeIt/nvSE-Installer/issues"
+  },
+  "homepage": "https://github.com/NolvusMadeIt/nvSE-Installer#readme",
+  "private": "true",
+  "dependencies": {
+    "jsdom": "^24.1.3"
+  }
+}

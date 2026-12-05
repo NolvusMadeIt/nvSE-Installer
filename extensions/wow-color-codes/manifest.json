@@ -1,0 +1,1 @@
+{ "id": "wow-color-codes", "name": "WoW Color Codes", "type": "plugin", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Pick class, quality and custom colours and insert |cff colour escape codes into your Lua.", "main": "main.js", "style": "style.css" }

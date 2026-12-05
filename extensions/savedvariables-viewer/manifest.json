@@ -1,0 +1,1 @@
+{ "id": "savedvariables-viewer", "name": "SavedVariables Viewer", "type": "module", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Browse the SavedVariables files the game wrote for any account or character as an expandable, searchable tree.", "main": "main.js", "style": "style.css" }

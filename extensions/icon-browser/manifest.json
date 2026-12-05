@@ -1,0 +1,1 @@
+{ "id": "icon-browser", "name": "Icon Browser", "type": "plugin", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Search every icon in your WoW install and insert its path or texture markup.", "main": "main.js", "style": "style.css" }

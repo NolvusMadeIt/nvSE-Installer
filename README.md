@@ -1,3 +1,3 @@
-# VS: WoW Developer
+# nvSE Installer
 
 Downloads and updates.

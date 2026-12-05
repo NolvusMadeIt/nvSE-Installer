@@ -1,0 +1,1 @@
+{ "id": "gist", "name": "Gist", "type": "plugin", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Create, browse and insert GitHub Gists from inside the editor.", "main": "main.js", "style": "style.css" }

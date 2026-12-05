@@ -1,0 +1,1 @@
+{ "id": "lua-snippets", "name": "Lua Snippets", "type": "plugin", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Ready-made WoW addon Lua snippets, plus your own saved snippets.", "main": "main.js", "style": "style.css" }

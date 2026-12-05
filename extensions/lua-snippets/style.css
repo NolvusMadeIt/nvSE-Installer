@@ -1,0 +1,5 @@
+.ls-top{padding:8px;display:flex;gap:6px;border-bottom:1px solid #333}.ls-top input{flex:1;background:#313131;border:1px solid #3c3c3c;color:#ddd;padding:4px 6px}
+.ls-sec{font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.05em;padding:10px 10px 4px}
+.ls-it{padding:6px 10px;cursor:pointer;border-left:2px solid transparent}.ls-it:hover{background:#2a2d2e;border-left-color:#4fa6ff}.ls-n{color:#ddd}.ls-d{color:#888;font-size:11px}
+.ls-pre{margin:4px 10px 8px;background:#1e1e1e;border:1px solid #333;padding:6px;font:11px Consolas,monospace;color:#d4d4d4;white-space:pre;overflow:auto;max-height:160px}
+.ls-b{background:#3a3d41;border:1px solid #4a4d51;color:#ddd;padding:3px 8px;cursor:pointer;border-radius:2px;font-size:12px}.ls-b.p{background:#0e639c;border-color:#1177bb}.ls-acts{display:flex;gap:6px;padding:0 10px 8px}

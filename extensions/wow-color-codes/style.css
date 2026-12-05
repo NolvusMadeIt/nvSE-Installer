@@ -1,0 +1,6 @@
+.cc-wrap{padding:10px;display:flex;flex-direction:column;gap:10px}.cc-sec{font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.05em;margin-top:4px}
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}.cc-sw{display:flex;align-items:center;gap:6px;padding:3px 6px;cursor:pointer;border:1px solid transparent;font-size:12px}.cc-sw:hover{border-color:#555;background:#2a2d2e}.cc-sw i{width:14px;height:14px;display:inline-block;border:1px solid #000}
+.cc-row{display:flex;gap:6px;align-items:center}.cc-row input[type=text]{flex:1;background:#313131;border:1px solid #3c3c3c;color:#ddd;padding:4px 6px;font-family:Consolas,monospace}
+.cc-prev{background:#000;padding:10px;font:14px "Friz Quadrata TT","Segoe UI",sans-serif;border:1px solid #333}
+.cc-code{font-family:Consolas,monospace;font-size:12px;color:#ce9178;word-break:break-all;background:#1e1e1e;padding:6px;border:1px solid #333}
+.cc-b{background:#3a3d41;border:1px solid #4a4d51;color:#ddd;padding:3px 10px;cursor:pointer;border-radius:2px;font-size:12px}.cc-b.p{background:#0e639c;border-color:#1177bb}

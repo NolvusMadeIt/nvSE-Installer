@@ -1,0 +1,3 @@
+.lsy{padding:10px;display:flex;flex-direction:column;gap:8px}.lsy-k{font-size:11px;color:#999}.lsy-v{font-family:Consolas,monospace;font-size:11px;color:#ccc;word-break:break-all}
+.lsy-b{background:#3a3d41;border:1px solid #4a4d51;color:#ddd;padding:4px 10px;cursor:pointer;border-radius:2px;font-size:12px}.lsy-b.p{background:#0e639c;border-color:#1177bb}.lsy-row{display:flex;gap:6px}
+.lsy-log{background:#1e1e1e;border:1px solid #333;padding:6px;font:11px Consolas,monospace;color:#bbb;max-height:300px;overflow:auto}.lsy-on{color:#8fe39b}.lsy-off{color:#ffb29a}

@@ -1,0 +1,1 @@
+{ "id": "localization-manager", "name": "Localization Manager", "type": "module", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Finds every L[\"...\"] string in your code, shows which locale files are missing them, and fills or edits translations.", "main": "main.js", "style": "style.css" }

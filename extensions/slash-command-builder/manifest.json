@@ -1,0 +1,1 @@
+{ "id": "slash-command-builder", "name": "Slash Command Builder", "type": "plugin", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Fill in a form to build a slash command with subcommands and help text, then insert the Lua.", "main": "main.js", "style": "style.css" }

@@ -1,0 +1,4 @@
+.sv-top{padding:8px;display:flex;flex-direction:column;gap:6px;border-bottom:1px solid #333}.sv-top select,.sv-top input{background:#313131;border:1px solid #3c3c3c;color:#ddd;padding:4px 6px}
+.sv-row{display:flex;gap:6px}.sv-b{background:#3a3d41;border:1px solid #4a4d51;color:#ddd;padding:3px 8px;cursor:pointer;border-radius:2px;font-size:12px}
+.sv-tree{font:12px Consolas,monospace;padding:6px 4px;overflow:auto}.sv-n{white-space:nowrap;padding:1px 2px;cursor:default}.sv-n:hover{background:#2a2d2e}.sv-t{cursor:pointer}
+.sv-k{color:#9cdcfe}.sv-s{color:#ce9178}.sv-num{color:#b5cea8}.sv-bool{color:#569cd6}.sv-c{color:#777}.sv-hit{background:#613214}.sv-m{color:#999;padding:10px;font-family:"Segoe UI",sans-serif}

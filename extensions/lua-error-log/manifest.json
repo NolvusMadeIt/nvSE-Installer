@@ -1,0 +1,1 @@
+{ "id": "lua-error-log", "name": "Lua Error Log Reader", "type": "module", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Reads the Lua errors the game saved (BugGrabber/BugSack) and the game's log files, and jumps to the line in your project.", "main": "main.js", "style": "style.css" }

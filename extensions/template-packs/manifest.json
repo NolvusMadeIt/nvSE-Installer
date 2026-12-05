@@ -1,0 +1,1 @@
+{ "id": "template-packs", "name": "Template Packs", "type": "module", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Adds ready-to-run addon parts (settings panel, minimap button, movable window, tooltip info and more) to your project and its .toc.", "main": "main.js", "style": "style.css" }

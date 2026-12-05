@@ -1,0 +1,1 @@
+{ "id": "live-sync", "name": "Live Sync", "type": "module", "version": "1.0.0", "author": "NolvusMadeIt", "description": "Copies your addon into the game's AddOns folder every time you save, so a /reload in game shows the change.", "main": "main.js", "style": "style.css" }
