@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:36:06.812Z",
+  "updated": "2026-12-06T20:33:15.981Z",
   "items": [
     {
       "id": "gist",
@@ -15,7 +15,7 @@
       "sha256": "608af5d601f7805fc7b9737ecceaf9453edccb37b646f033cf82a47c08244633",
       "size": 2492,
       "files": 3,
-      "downloads": 2,
+      "downloads": 3,
       "published": "2026-12-05T06:45:32.273Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/gist"
     },
@@ -33,7 +33,7 @@
       "sha256": "954897bed1c70e31f482144e81902cd34d4e0676cd02508d8528ad4f5716d442",
       "size": 2121,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.295Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/icon-browser"
     },
@@ -51,7 +51,7 @@
       "sha256": "3c43509ae87e5b3b9988cc5cb955e942a9d5317a96d9c8661e540f69a791dbd0",
       "size": 1995,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.318Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/live-sync"
     },
@@ -69,7 +69,7 @@
       "sha256": "15c4013f4eb9c4bdf1d24b6b0a677da8f61b54254b6e23ff16edff87fc9bd844",
       "size": 4337,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.340Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/localization-manager"
     },
@@ -87,7 +87,7 @@
       "sha256": "4929bb730e2e5f1c3c4bea8fc42a0457be1e33e79dd63aee47618f2c89b58344",
       "size": 4606,
       "files": 4,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.362Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/lua-error-log"
     },
@@ -105,7 +105,7 @@
       "sha256": "567a688e450b78dbb974669473415ad63f954a669b58dd67f59c2e07f01fb8eb",
       "size": 3221,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.386Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/lua-snippets"
     },
@@ -123,7 +123,7 @@
       "sha256": "40238b17e0455904c6448b0f16b0d1a0e3b4b64a7aa9f1c6b747b4ae9df13dab",
       "size": 4179,
       "files": 4,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.410Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/savedvariables-viewer"
     },
@@ -141,7 +141,7 @@
       "sha256": "5412d2ca0a770bf6e1ca068b37077a49e8e6dbc4f2b87c1214b4b525674ecf68",
       "size": 2321,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.431Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/slash-command-builder"
     },
@@ -159,7 +159,7 @@
       "sha256": "e04bbbd13576ecc6326bfb80d5d6185957da2406cd0cc5c07766a76bef576f62",
       "size": 4067,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.454Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/template-packs"
     },
@@ -177,7 +177,7 @@
       "sha256": "42a9d34efa9d43d4df9c86d250442a800d3c118fbdd4a4dac82abca8756ead65",
       "size": 2384,
       "files": 3,
-      "downloads": 1,
+      "downloads": 2,
       "published": "2026-12-05T06:45:32.475Z",
       "source": "https://github.com/NolvusMadeIt/nvSE-Installer/tree/main/extensions/wow-color-codes"
     }
